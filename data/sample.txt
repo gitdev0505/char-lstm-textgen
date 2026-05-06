@@ -1,0 +1,6 @@
+Once upon a time, there was a small neural network.
+It learned patterns, one character at a time.
+With enough examples and patience, it began to write.
+
+This is a tiny sample dataset.
+Replace this file with your own text for better results.
